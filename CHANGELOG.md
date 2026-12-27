@@ -4,6 +4,13 @@ Il formato segue il versionamento x.y.z: x per le grosse novita' o i
 refactoring profondi, y per ogni nuova funzionalita', z per ogni
 correzione o cambiamento minore.
 
+## 6.0.1 del 27 dicembre 2026
+
+- Il grafico sonoro richiede almeno cinque valori Elo, il minimo
+  accettato da sonify: con tre o quattro il programma si fermava con
+  un errore. Se sonify rifiuta i dati, ora compare il motivo e si torna
+  al menu. Contributo di WheatEars, pull request 3, issue 2.
+
 ## 6.0.0 del 7 settembre 2026
 
 Revisione 1 dell'analisi del codice. Ventiquattro rilievi corretti su

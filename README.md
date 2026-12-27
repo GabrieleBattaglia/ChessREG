@@ -2,7 +2,7 @@
 
 Chess Registry. This utility helps chess players, especially the blind, to keep track of their boards and Elo scores while they have multiple boards used to play online.
 
-Versione 6.0.0 del 7 settembre 2026.
+Versione 6.0.1 del 27 dicembre 2026.
 
 ## Come si usa
 Avvia ChessReg.py e digita i comandi al prompt, confermando con INVIO. Il punto interrogativo mostra il menu, un INVIO a vuoto esce. Ogni modifica viene salvata sul disco subito, quindi non c'e' niente da perdere uscendo.

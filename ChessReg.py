@@ -6,6 +6,7 @@
 # 02/09/2026 Versione 5.0.1, Vecchiume rimossa da GBUtils V92 e riportata qui in locale.
 # 07/09/2026 Versione 6.0.0, revisione 1 dell'analisi del codice: archivio protetto,
 #            salvataggio atomico, statistiche corrette e messaggi accessibili.
+# 27/12/2026 Versione 6.0.1, il grafico sonoro richiede almeno cinque valori Elo.
 # Autori: Gabriele Battaglia (IZ4APU) & ClaudIA (Claude Opus 5, modalita' auto)
 
 import json
@@ -46,9 +47,9 @@ def Vecchiume(y=1974, m=9, g=13, h=22, i=10):
 
 
 # Costanti
-VERSIONE = "6.0.0"
-RELEASE_DATE = "7 settembre 2026"
-RELEASE_STAMP = (2026, 9, 7, 22, 30)
+VERSIONE = "6.0.1"
+RELEASE_DATE = "27 dicembre 2026"
+RELEASE_STAMP = (2026, 12, 27, 20, 28)
 NASCITA_STAMP = (2018, 12, 21, 22, 10)
 
 # Quanti valori servono come minimo per il grafico sonoro,
