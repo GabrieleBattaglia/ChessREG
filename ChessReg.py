@@ -53,7 +53,7 @@ NASCITA_STAMP = (2018, 12, 21, 22, 10)
 
 # Quanti valori servono come minimo per il grafico sonoro,
 # per la stringa DEA e per le statistiche Elo.
-MIN_GRAFICO = 3
+MIN_GRAFICO = 5
 MIN_DEA = 5
 MIN_STATISTICHE = 6
 
@@ -497,7 +497,11 @@ def Grafson(e):
     durgraf = dgt("Durata del grafico in secondi? ", kind="f", fmin=1.0, fmax=120.0, default=20.0)
     print(f"Grafico sonoro degli ultimi {q} punteggi Elo.")
     print(f"Durata: {durgraf:.1f} secondi.")
-    sonify(e[len(e)-q:len(e)], durgraf, vol=0.3)
+    try:
+        sonify(e[len(e)-q:len(e)], durgraf, vol=0.3)
+    except ValueError as errore:
+        print("Grafico sonoro non disponibile.")
+        print(f"Motivo: {errore}")
     return
 
 def Perc(x, y=100):
